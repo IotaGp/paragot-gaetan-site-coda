@@ -5,6 +5,7 @@ Pas de site précis, ce que j'ai imaginé de mieux pour que mes poèmes soient m
 ## Plan du site
 - Accueil : le titre et le logo à côté,la recherche pour un titre, tous les poèmes disponibles en preview et les autres pages: catégories, abonnement et contact
 - Catégories : Toutes les catégories de poèmes disponibles
+- Abonnement : Tous les abonnements dispos(2 ou 3)
 - Contact : formulaire
 ## Textes
 ### Accueil
