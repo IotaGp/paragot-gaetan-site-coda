@@ -10,24 +10,64 @@
 body{
     background-color: var(--fond);
     font-family: cursive;
+    margin: 0px;
+    line-height: 1.5px;
+    font-family: Arial, sans-serif;
+    background-color: rgba(78, 16, 16, 0.9);
+    color: azure;
+    text-align: center;
 }
 
 header{
-    text-align: center;
-    color: forestgreen;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 10px;
+    background-color: #111111;
+    color: azure;
+    padding: 10px 0px;
+}
+
+header > p{
+    padding-left: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    color: aqua;
+}
+
+.pres{
+    display: inline-flex;
 }
 
 nav ul{
-    text-align: left;
-    display: flex;
-    gap: 30px;
-    background-color: #111111;
-    color: azure;
+    display: flex; flex-wrap: wrap; margin: 0px; padding: 0px;
+    list-style: none;
+    gap: 6px;
 }
-nav ul a{
-    color: azure;
+
+nav a{
+    color: aqua;
+    display: block; padding: 15px 14px; border-radius: 999px;
+    text-decoration: none;
+    font-weight: bold;
 }
+
+nav a.active,
+nav a:hover { background-color: azure; color: black;}
 
 .post{
     grid-auto-flow: dense;
+}
+
+main{
+    padding-top: 50px;
+    text-align: center;
+}
+
+main ul{
+    list-style-type: disc;
+}
+
+main li{
+    font-size: 24px;
+    text-align: left;
+    padding: 50px 0px;
 }
