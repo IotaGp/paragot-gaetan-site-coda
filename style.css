@@ -11,10 +11,23 @@ body{
     background-color: var(--fond);
     font-family: cursive;
 }
+
 header{
     text-align: center;
     color: forestgreen;
 }
-nav{
+
+nav ul{
     text-align: left;
+    display: flex;
+    gap: 30px;
+    background-color: #111111;
+    color: azure;
+}
+nav ul a{
+    color: azure;
+}
+
+.post{
+    grid-auto-flow: dense;
 }
