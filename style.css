@@ -97,22 +97,3 @@ figure img{
 .faq details{
     padding: 25px 0px;
 }
-
-.conteneur{
-    width: 1140px;
-    margin: 0 auto;
-    display: flex;
-    gap: 20px;
-}
-
-@media screen and (max-width: 768px) {
-    .conteneur{
-        width: 100%;
-        padding: 0px 16px;
-        flex-direction: column;
-    }
-
-    .titre{
-        font-size: 1.5rem;
-    }
-}
