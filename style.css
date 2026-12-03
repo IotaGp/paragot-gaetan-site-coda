@@ -1,3 +1,20 @@
+:root {
+  --noir: #111111;
+  --violet: #4B00EB;
+  --jaune: #DDF849;
+  --fond: #F4F4F6;
+  --gris: #666666;
+  --rayon: 14px;
+}
+
 body{
-    background-color: rgb(137, 239, 234);
+    background-color: var(--fond);
+    font-family: cursive;
+}
+header{
+    text-align: center;
+    color: forestgreen;
+}
+nav{
+    text-align: left;
 }
