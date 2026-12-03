@@ -12,7 +12,7 @@ body{
     background-color: var(--fond);
     font-family: cursive;
     margin: 0px;
-    line-height: 1.5px;
+    line-height: 1.5;
     font-family: Arial, sans-serif;
     background-color: rgba(78, 16, 16, 0.9);
     color: azure;
@@ -24,7 +24,6 @@ header{
     gap: 10px;
     background-color: #111111;
     color: azure;
-    padding: 10px 0px;
 }
 
 header > p{
@@ -54,17 +53,9 @@ nav a{
 nav a.active,
 nav a:hover { background-color: azure; color: black;}
 
-.post{
-    grid-auto-flow: dense;
-}
-
 main{
     padding-top: 50px;
     text-align: center;
-}
-
-main h1{
-    padding-bottom: 15px;
 }
 
 main ul{
@@ -74,7 +65,7 @@ main ul{
 main li{
     font-size: 24px;
     text-align: left;
-    padding: 50px 0px;
+    padding: 10px 0px;
 }
 
 .grille{
@@ -88,10 +79,6 @@ figure img{
 
 .poeme img{
     margin-bottom: 250px;
-}
-
-.contact a{
-    padding: 50px 0px;
 }
 
 .faq details{
