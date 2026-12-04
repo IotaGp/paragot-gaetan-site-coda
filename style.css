@@ -69,13 +69,21 @@ main li{
 }
 
 .grille{
-    display:flex; flex-wrap: wrap;
+    display:flex; flex-wrap: wrap;    
 }
+
+/*figure{
+    background-image: url('img/voir_plus.png');
+    border-radius: var(--arrondi);
+
+}*/
 
 figure img{
     border-radius: var(--arrondi);
     margin-bottom: 10px;
 }
+
+figure img:hover { opacity: calc(0);}
 
 .poeme img{
     margin-bottom: 250px;
