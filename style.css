@@ -14,8 +14,9 @@ body{
     margin: 0px;
     line-height: 1.5;
     font-family: Arial, sans-serif;
-    background-image: 
-    linear-gradient(rgb(133, 12, 12), rgba(78, 16, 16, 0.9));
+    background-image: url("img/couverture.avif");
+    background-size: cover;
+    background-position: center;
     color: azure;
     text-align: center;
 }
@@ -55,7 +56,7 @@ nav a.active,
 nav a:hover { background-color: azure; color: black;}
 
 main{
-    padding-top: 50px;
+    padding: 50px 0;
     text-align: center;
 }
 
@@ -84,7 +85,7 @@ figure img{
     margin-bottom: 10px;
 }
 
-figure img:hover { opacity: calc(0);}
+figure img:hover { opacity: calc(0.5);}
 
 .poeme img{
     margin-bottom: 250px;
@@ -92,6 +93,14 @@ figure img:hover { opacity: calc(0);}
 
 .faq details{
     padding: 25px 0px;
+}
+
+.categorie h1{
+    font-size: 50px;
+}
+
+.categorie h2{
+    font-size: 34px;
 }
 
 .categorie ul{
