@@ -85,7 +85,30 @@ figure img{
     padding: 25px 0px;
 }
 
+.categorie ul{
+    list-style: none;
+    padding: 0;
+}
+
+.categorie li{
+    position: relative;
+    padding-left: 3rem;
+}
+
+.categorie li::before{
+    content: '📖';
+    position: absolute;
+    left: 5px;
+}
+
+.categorie a{
+    text-decoration: none;
+    color: azure;
+}
+/*Fin du code pour les pages*/
+
 /*Pour les différentes dimensions*/
+
 img{
     max-width: 100%;
     height: auto;
