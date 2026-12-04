@@ -14,7 +14,8 @@ body{
     margin: 0px;
     line-height: 1.5;
     font-family: Arial, sans-serif;
-    background-color: rgba(78, 16, 16, 0.9);
+    background-image: 
+    linear-gradient(rgb(133, 12, 12), rgba(78, 16, 16, 0.9));
     color: azure;
     text-align: center;
 }
