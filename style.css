@@ -35,8 +35,19 @@ header > p{
     color: aqua;
 }
 
-.pres{
-    display: inline-flex;
+main{
+    padding: 50px 0;
+    text-align: center;
+}
+
+main ul{
+    list-style-type: disc;
+}
+
+main li{
+    font-size: 24px;
+    text-align: left;
+    padding: 10px 0px;
 }
 
 nav ul{
@@ -54,21 +65,6 @@ nav a{
 
 nav a.active,
 nav a:hover { background-color: azure; color: black;}
-
-main{
-    padding: 50px 0;
-    text-align: center;
-}
-
-main ul{
-    list-style-type: disc;
-}
-
-main li{
-    font-size: 24px;
-    text-align: left;
-    padding: 10px 0px;
-}
 
 .grille{
     display:flex; flex-wrap: wrap;    
@@ -123,6 +119,14 @@ figure img:hover { opacity: calc(0.5);}
     text-decoration: none;
     color: azure;
 }
+
+.contact section{
+    padding-top: 50px;
+    display: flexbox;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+}
+
 /*Fin du code pour les pages*/
 
 /*Pour les différentes dimensions*/
