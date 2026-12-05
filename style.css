@@ -120,6 +120,35 @@ figure img:hover { opacity: calc(0.5);}
     color: azure;
 }
 
+.abo ul>li{
+    list-style: none;
+    padding: 0;
+    position: relative;
+    padding-left: 3rem;
+}
+
+.abo ul>li::before{
+    position: absolute;
+    left: 5px;
+}
+
+.dons>li::before{
+    content: '💸';
+}
+
+.duree>li::before{
+    content: '🗓️';
+}
+
+.somme a{
+    text-decoration: none;
+    color: azure;
+}
+.somme a:hover{
+    text-decoration: none;
+    color: rgb(227, 70, 123);
+}
+
 .contact section{
     padding-top: 50px;
     display: flexbox;
