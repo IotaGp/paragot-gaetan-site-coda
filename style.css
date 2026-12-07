@@ -246,7 +246,7 @@ img{
 
     div p{
     margin-left: 175px;
-    margin-bottom: 15px;
+    justify-content: flex-end;
     }
 
 }
