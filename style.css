@@ -250,4 +250,11 @@ img{
         margin-bottom: 40px;
     }
 
+    .new p{
+        
+        font-size: 10px;
+        top: -20px;
+        right: 10px;
+    }
+
 }
