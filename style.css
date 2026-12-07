@@ -67,7 +67,8 @@ nav a.active,
 nav a:hover { background-color: azure; color: black;}
 
 .grille{
-    display:flex; flex-wrap: wrap;    
+    display:flex; flex-wrap: wrap;
+    justify-content: center;
 }
 
 /*figure{
