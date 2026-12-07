@@ -156,6 +156,10 @@ figure img:hover { opacity: calc(0.5);}
     justify-content: center;
 }
 
+.poeme img{
+    border-radius: var(--arrondi);
+}
+
 /*Fin du code pour les pages*/
 
 /*Pour les différentes dimensions*/
