@@ -161,12 +161,18 @@ figure img:hover { opacity: calc(0.5);}
     border-radius: var(--arrondi);
 }
 
-div p{
+.new{
+    position: relative;
+}
+
+.new p{
     position: absolute;
-    margin-left: 225px;
+    right: 20px;
+    top: -10px;
     background-color: red;
     border-radius: var(--arrondi);
-    padding: 5px
+    padding: 10px;
+    font-size: 15px;
 }
 
 /*Fin du code pour les pages*/
@@ -245,7 +251,7 @@ img{
     }
 
     div p{
-    margin-left: 175px;
+        left: 175px;
     }
 
 }
