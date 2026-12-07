@@ -160,6 +160,14 @@ figure img:hover { opacity: calc(0.5);}
     border-radius: var(--arrondi);
 }
 
+div p{
+    position: absolute;
+    margin-left: 225px;
+    background-color: red;
+    border-radius: var(--arrondi);
+    padding: 5px
+}
+
 /*Fin du code pour les pages*/
 
 /*Pour les différentes dimensions*/
