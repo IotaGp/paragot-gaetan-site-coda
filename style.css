@@ -77,6 +77,20 @@ main li{
     padding: 10px 0px;
 }
 
+#bouton_menu { background: transparent;
+    padding: 15px 14px; color: aqua;
+    font-weight: bold; border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    display: none;
+    font-size: 20px;
+}
+
+#bouton_menu:hover{
+    background-color: white;
+    color: #111111;
+}
+
 nav ul{
     display: flex; flex-wrap: wrap; margin: 0px; padding: 0px;
     list-style: none;
@@ -92,9 +106,9 @@ nav a{
 
 nav a.active,
 nav a:hover { background-color: azure; color: black;}
-nav button:hover { background-color: azure; color: black;}
+button.mode:hover { background-color: azure; color: black;}
 
-nav button{
+button.mode{
     background-color: transparent;
     color: aqua;
     display: block; padding: 13px 15px; border-radius: 14px; border: transparent;
@@ -276,9 +290,15 @@ img{
         justify-content: center;
     }
 
+    #bouton_menu { display: block; }
+
     header > p{
         padding-left: 0px;
     }
+
+    .menu { display: none; width: 100%; flex-direction: column; }
+
+    .menu.ouverte { display: flex; margin-top: 16px; }
 
     nav ul{
         justify-content: center;
