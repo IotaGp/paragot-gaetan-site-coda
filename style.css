@@ -203,6 +203,22 @@ figure img:hover { opacity: calc(0.5);}
     font-size: 15px;
 }
 
+.compte{
+    padding: 15px, 10px;
+    margin: 15px, 15px;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+}
+
+footer section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
 /*Fin du code pour les pages*/
 
 /*Pour les différentes dimensions*/
