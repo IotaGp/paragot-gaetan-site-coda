@@ -178,11 +178,40 @@ figure img:hover { opacity: calc(0.5);}
     color: rgb(227, 70, 123);
 }
 
-.contact section{
+.compte section{
     padding-top: 50px;
-    display: flexbox;
-    grid-template-columns: repeat(4, 1fr);
+    align-self: center;
     justify-content: center;
+}
+
+.compte {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.btn_connexion,
+input.compte{
+    background-color: transparent;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+    border: transparent;
+}
+
+.btn_connexion:hover{
+    background-color: #111111;
+    color: aqua;
+}
+
+input.compte:hover{
+    background-color: #111111;
+    color: aqua;
+    margin: 10px;
+}
+
+.btn_connexion{
+    border:transparent;border-radius:  var(--arrondi);
 }
 
 .poeme img{
