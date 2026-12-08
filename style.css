@@ -21,6 +21,10 @@ body{
     text-align: center;
 }
 
+body .soleil{
+    display: none;
+}
+
 body.dark{
     background: #111111;
     color: white;
@@ -34,6 +38,14 @@ body.dark section{
 .dark header{
     background: #110101;
     color: white;
+}
+
+body.dark .lune{
+    display: none;
+}
+
+body.dark .soleil{
+    display: inline;
 }
 
 header{
