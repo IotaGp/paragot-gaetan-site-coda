@@ -21,6 +21,22 @@ body{
     text-align: center;
 }
 
+body.dark{
+    background: #111111;
+    color: white;
+}
+
+body.dark section{
+    background: #111111;
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px #0005
+}
+
+.dark header{
+    background: #110101;
+    color: white;
+}
+
 header{
     display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
     gap: 10px;
@@ -65,6 +81,15 @@ nav a{
 
 nav a.active,
 nav a:hover { background-color: azure; color: black;}
+nav button:hover { background-color: azure; color: black;}
+
+nav button{
+    background-color: transparent;
+    color: aqua;
+    display: block; padding: 13px 15px; border-radius: 14px; border: transparent;
+    text-decoration: none;
+    font-weight: bold;
+}
 
 .grille{
     display:flex; flex-wrap: wrap;
