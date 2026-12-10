@@ -7,12 +7,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Poème 20 - Les poèmes de Gaëtan</title>
     <meta name="description" content="Poème 20 de l'auteur Gaëtan Paragot.">
+    <script src="../script.js" defer></script>
 </head>
 <body>
     <header>
         <p>Les poèmes de Gaëtan</p>
+        <button id="bouton_menu" type="button" aria-controls="menu" aria-expanded="false" class="mode">☰ Menu</button>
+        <button id="theme" type="button" class="mode"><span class="lune">🌑</span><span class="soleil">☀️</span></button>
         <nav>
-            <ul>
+            <ul id="menu" class="menu">
                 <li><a href="../index.html">Accueil</a></li>
                 <li><a href="../categorie.html">Catégories</a></li>
                 <li><a href="../abo.html">Abonnement</a></li>
