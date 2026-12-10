@@ -2,6 +2,9 @@
 document.querySelector("#theme").classList.toggle("light");
 document.querySelector("#theme").classList.remove("light");
 const bouton = document.querySelector("#theme");
+if (localStorage.getItem('theme') === 'light'){
+    document.body.classList.remove("light");
+}
 bouton.addEventListener("click", () => document.body.classList.toggle("light"));
 const root = document.documentElement;
 const storageKey = "theme";
