@@ -4,10 +4,9 @@ document.querySelector("#theme").classList.remove("light");
 const bouton = document.querySelector("#theme");
 bouton.addEventListener("click", () => document.body.classList.toggle("light"));
 const root = document.documentElement;
-const storageKey = "tqqt-theme";
+const storageKey = "theme";
 const themeEnregistre = localStorage.getItem(storageKey);
-
-root.dataset.theme = themeEnregistre === "dark" ? "dark" : "light";
+root.dataset.theme = themeEnregistre === "light" ? "light" : document.body.classList.toggle("light");
 
 document.querySelector("#menu").classList.toggle("ouverte");
 document.querySelector("#menu").classList.remove("ouverte");

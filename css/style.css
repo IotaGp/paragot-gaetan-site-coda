@@ -160,6 +160,9 @@ figure img:hover { transform: scale(1.1);
 }
 
 .categorie ul{
+    margin-left: 250px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
     list-style: none;
     padding: 0;
 }
@@ -178,6 +181,10 @@ figure img:hover { transform: scale(1.1);
 .categorie a{
     text-decoration: none;
     color: azure;
+}
+
+main.light a{
+    color: black;
 }
 
 .abo ul>li{
