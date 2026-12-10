@@ -21,31 +21,30 @@ body{
     text-align: center;
 }
 
-body .soleil{
+body .lune{
     display: none;
 }
 
-body.dark{
-    background: #111111;
+body.light{
+    background: #f404c4;
+    color: black;
+}
+
+body.light section{
+    background: #f404c4;
+}
+
+.light header{
+    background: #8a0770;
     color: white;
 }
 
-body.dark section{
-    background: #111111;
-    box-shadow: 0 15px 40px #0005
-}
-
-.dark header{
-    background: #110101;
-    color: white;
-}
-
-body.dark .lune{
-    display: none;
-}
-
-body.dark .soleil{
+body.light .lune{
     display: inline;
+}
+
+body.light .soleil{
+    display: none;
 }
 
 header{
@@ -132,7 +131,9 @@ figure img{
     margin-bottom: 10px;
 }
 
-figure img:hover { opacity: calc(0.5);}
+figure img:hover { transform: scale(1.1);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
 
 .poeme img{
     margin-bottom: 250px;

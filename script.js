@@ -1,10 +1,13 @@
 // Écrire le JavaScript ici.
-document.querySelector("#theme").classList.toggle("dark");
-document.querySelector("#theme").classList.remove("dark");
+document.querySelector("#theme").classList.toggle("light");
+document.querySelector("#theme").classList.remove("light");
 const bouton = document.querySelector("#theme");
-bouton.addEventListener("click", () => document.body.classList.toggle("dark"));
-bouton.addEventListener("click", () => document.body.contentEditable.toggle("☀️"));
-localStorage.setItem("theme", theme);
+bouton.addEventListener("click", () => document.body.classList.toggle("light"));
+const root = document.documentElement;
+const storageKey = "tqqt-theme";
+const themeEnregistre = localStorage.getItem(storageKey);
+
+root.dataset.theme = themeEnregistre === "dark" ? "dark" : "light";
 
 document.querySelector("#menu").classList.toggle("ouverte");
 document.querySelector("#menu").classList.remove("ouverte");
