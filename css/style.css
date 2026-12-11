@@ -1,14 +1,14 @@
 :root {
-  --noir: #111111;
-  --violet: #4B00EB;
-  --jaune: #DDF849;
-  --fond: #F4F4F6;
-  --gris: #666666;
-  --rayon: 14px;
-  --arrondi: 25px;
+    --noir: #111111;
+    --violet: #4B00EB;
+    --jaune: #DDF849;
+    --fond: #F4F4F6;
+    --gris: #666666;
+    --rayon: 14px;
+    --arrondi: 25px;
 }
 
-body{
+body {
     background-color: var(--fond);
     font-family: cursive;
     margin: 0px;
@@ -21,106 +21,128 @@ body{
     text-align: center;
 }
 
-body .lune{
+body .lune {
     display: none;
 }
 
-body.light{
+body.light {
     background: #f404c4;
     color: black;
 }
 
-.light header{
+.light header {
     background: #8a0770;
     color: white;
 }
 
-body.light .lune{
+body.light .lune {
     display: inline;
 }
 
-body.light .soleil{
+body.light .soleil {
     display: none;
 }
 
-.light main a{
+.light main a {
     color: #111111;
 }
 
-header{
-    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
     gap: 10px;
     background-color: #111111;
     color: azure;
 }
 
-header > a{
+header>a {
     text-decoration: none;
 }
 
-header p{
+header p {
     padding-left: 10px;
     font-size: 24px;
     font-weight: bold;
     color: aqua;
 }
 
-main{
+main {
     padding: 50px 0;
     text-align: center;
 }
 
-main ul{
+main ul {
     list-style-type: disc;
 }
 
-main li{
+main li {
     font-size: 24px;
     text-align: left;
     padding: 10px 0px;
 }
 
-#bouton_menu { background: transparent;
-    padding: 15px 14px; color: aqua;
-    font-weight: bold; border: none;
+#bouton_menu {
+    background: transparent;
+    padding: 15px 14px;
+    color: aqua;
+    font-weight: bold;
+    border: none;
     border-radius: 25px;
     cursor: pointer;
     display: none;
     font-size: 20px;
 }
 
-#bouton_menu:hover{
+#bouton_menu:hover {
     background-color: white;
     color: #111111;
 }
 
-nav ul{
-    display: flex; flex-wrap: wrap; margin: 0px; padding: 0px;
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0px;
+    padding: 0px;
     list-style: none;
     gap: 6px;
 }
 
-nav a{
+nav a {
     color: aqua;
-    display: block; padding: 15px 14px; border-radius: 999px;
+    display: block;
+    padding: 15px 14px;
+    border-radius: 999px;
     text-decoration: none;
     font-weight: bold;
 }
 
 nav a.active,
-nav a:hover { background-color: azure; color: black;}
-button.mode:hover { background-color: azure; color: black;}
+nav a:hover {
+    background-color: azure;
+    color: black;
+}
 
-button.mode{
+button.mode:hover {
+    background-color: azure;
+    color: black;
+}
+
+button.mode {
     background-color: transparent;
     color: aqua;
-    display: block; padding: 13px 15px; border-radius: 14px; border: transparent;
+    display: block;
+    padding: 13px 15px;
+    border-radius: 14px;
+    border: transparent;
     text-decoration: none;
     font-weight: bold;
 }
 
-.grille{
-    display:flex; flex-wrap: wrap;
+.grille {
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
 }
 
@@ -130,114 +152,117 @@ button.mode{
 
 }*/
 
-figure img{
+figure img {
     border-radius: var(--arrondi);
     margin-bottom: 10px;
 }
 
-figure img:hover { transform: scale(1.1);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+figure img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
 }
 
-.poeme img{
+.poeme img {
     margin-bottom: 250px;
 }
 
-.poeme .plsp{
+.poeme .plsp {
     margin-bottom: 0px;
 }
 
-.poeme div{
-    margin: 0 500px;
+.poeme div {
+    margin: 0 150px;
+    font-size: 20px;
     border-left: 6px solid #8a0707;
     border-bottom: 6px solid #8a0707;
     border-radius: var(--arrondi);
     display: grid;
     grid-template-columns: repeat(1fr);
     align-content: center;
-    background-color: white; 
+    background-color: white;
     color: #111111;
 }
 
-.light .poeme div{
+.light .poeme div {
     border-left: 6px solid #8a0770;
     border-bottom: 6px solid #8a0770;
 }
 
-.date{
+.date {
     margin-right: 200px;
 }
 
-.faq details{
+.faq details {
     padding: 25px 0px;
 }
 
-.categorie h1{
+.categorie h1 {
     font-size: 50px;
 }
 
-.categorie h2{
+.categorie h2 {
     font-size: 34px;
 }
 
-.categorie ul{
+.categorie ul {
     margin-left: 250px;
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3, 1fr);
     list-style: none;
     padding: 0;
 }
 
-.categorie li{
+.categorie li {
     position: relative;
     padding-left: 3rem;
 }
 
-.categorie li::before{
+.categorie li::before {
     content: '📖';
     position: absolute;
     left: 5px;
 }
 
-.categorie a{
+.categorie a {
     text-decoration: none;
     color: azure;
 }
 
-main.light a{
+main.light a {
     color: black;
 }
 
-.abo ul>li{
+.abo ul>li {
     list-style: none;
     padding: 0;
     position: relative;
     padding-left: 3rem;
 }
 
-.abo ul>li::before{
+.abo ul>li::before {
     position: absolute;
     left: 5px;
 }
 
-.dons>li::before{
+.dons>li::before {
     content: '💸';
 }
 
-.duree>li::before{
+.duree>li::before {
     content: '🗓️';
 }
 
-.somme a{
+.somme a {
     text-decoration: none;
     color: azure;
 }
-.somme a:hover{
+
+.somme a:hover {
     text-decoration: none;
     color: rgb(227, 70, 123);
 }
 
-.compte section{
+.compte section {
     padding-top: 50px;
     align-self: center;
     justify-content: center;
@@ -250,7 +275,7 @@ main.light a{
 }
 
 .btn_connexion,
-input.compte{
+input.compte {
     background-color: transparent;
     color: white;
     font-weight: bold;
@@ -258,30 +283,31 @@ input.compte{
     border: transparent;
 }
 
-.btn_connexion:hover{
+.btn_connexion:hover {
     background-color: #111111;
     color: aqua;
 }
 
-input.compte:hover{
+input.compte:hover {
     background-color: #111111;
     color: aqua;
     margin: 10px;
 }
 
-.btn_connexion{
-    border:transparent;border-radius:  var(--arrondi);
-}
-
-.poeme img{
+.btn_connexion {
+    border: transparent;
     border-radius: var(--arrondi);
 }
 
-.new{
+.poeme img {
+    border-radius: var(--arrondi);
+}
+
+.new {
     position: relative;
 }
 
-.new p{
+.new p {
     position: absolute;
     right: 20px;
     top: -10px;
@@ -291,17 +317,17 @@ input.compte:hover{
     font-size: 15px;
 }
 
-.compte{
+.compte {
     padding: 15px, 10px;
     margin: 15px, 15px;
 }
 
-footer{
+footer {
     display: flex;
     flex-direction: column;
 }
 
-footer section{
+footer section {
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -311,88 +337,103 @@ footer section{
 
 /*Pour les différentes dimensions*/
 
-img{
+img {
     max-width: 100%;
     height: auto;
 }
 
 /*Pour les tablettes*/
 @media (max-width: 768px) {
-    header{
+    header {
         flex-direction: column;
         justify-content: center;
     }
 
-    #bouton_menu { display: block; }
+    #bouton_menu {
+        display: block;
+    }
 
-    header > p{
+    header>p {
         padding-left: 0px;
     }
 
-    .menu { display: none; width: 100%; flex-direction: column; }
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+    }
 
-    .menu.ouverte { display: flex; margin-top: 16px; }
+    .menu.ouverte {
+        display: flex;
+        margin-top: 16px;
+    }
 
-    nav ul{
+    nav ul {
         justify-content: center;
     }
 
-    nav a{
+    nav a {
         padding: 10px 12px;
     }
 
-    main{
+    main {
         padding: 30px 15px 0px;
     }
 
-    main li{
+    main li {
         font-size: 18px;
         padding: 5px 0;
     }
 
-    .poeme img{
+    .categorie ul {
+        margin-left: 70px;
+    }
+
+    .poeme img {
         margin-bottom: 80px;
     }
 
-    .poeme div{
+    .poeme div {
         margin: 0 100px;
+        font-size: 16px;
     }
 
 }
+
 /*Pour les téléphones*/
 @media (max-width: 480px) {
-    header > p{
+    header>p {
         font-size: 20px;
     }
 
-    nav ul{
+    nav ul {
         flex-direction: column;
         align-items: center;
     }
 
-    main h1{
+    main h1 {
         font-size: 1.6rem;
     }
 
-    main li{
+    main li {
         font-size: 16px;
         padding: 5px 0;
     }
 
-    .grille{
+    .grille {
         flex-direction: column;
         align-items: center;
     }
 
-    figure{
+    figure {
         margin: 0 0 20px;
     }
 
-    .poeme img{
+    .poeme img {
         margin-bottom: 40px;
     }
 
-    .new p{
+    .new p {
         right: -25px;
         top: -25px;
     }

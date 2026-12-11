@@ -12,8 +12,8 @@ bouton.addEventListener("click", () => {
     localStorage.setItem("theme", clair ? "light" : "dark");
 });
 
-    document.querySelector("#menu").classList.toggle("ouverte");
-    document.querySelector("#menu").classList.remove("ouverte");
-    const bouton_menu = document.querySelector("#bouton_menu");
-    const menu = document.querySelector("#menu");
-    bouton_menu.addEventListener("click", () => menu.classList.toggle("ouverte"));
+document.querySelector("#menu").classList.toggle("ouverte");
+document.querySelector("#menu").classList.remove("ouverte");
+const bouton_menu = document.querySelector("#bouton_menu");
+const menu = document.querySelector("#menu");
+bouton_menu.addEventListener("click", () => menu.classList.toggle("ouverte"));
