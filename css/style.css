@@ -354,6 +354,10 @@ img{
         margin-bottom: 80px;
     }
 
+    .poeme div{
+        margin: 0 100px;
+    }
+
 }
 /*Pour les téléphones*/
 @media (max-width: 480px) {
