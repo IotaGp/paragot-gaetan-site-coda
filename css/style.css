@@ -322,6 +322,30 @@ input.compte:hover {
     margin: 15px, 15px;
 }
 
+.slide{
+    background-color: #666666;
+    padding: 20px;
+    position: absolute;
+}
+
+#precedent{
+    left: 150px;
+    top: 600px;
+}
+
+#suivant{
+    right: 150px;
+    top: 600px;
+}
+
+.photo1{
+    display: inline;
+}
+
+.photo2{
+    display: none;
+}
+
 footer {
     display: flex;
     flex-direction: column;
